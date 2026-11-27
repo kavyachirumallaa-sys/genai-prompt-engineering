@@ -1,0 +1,9 @@
+Machine learning is a branch of artificial intelligence
+that enables computers to learn from data without being
+explicitly programmed.
+
+The three main types of machine learning are supervised
+learning, unsupervised learning and reinforcement learning.
+
+Machine learning is used in healthcare, finance,
+recommendation systems and fraud detection.

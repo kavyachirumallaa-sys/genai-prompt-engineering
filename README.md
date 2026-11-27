@@ -103,7 +103,30 @@ The Streamlit web app is deployed using Streamlit Community Cloud. The Gemini AP
 - Improve API error handling and rate-limit management
 - Add configurable model settings
 - Improve the user interface and usability
+## Day 8 — AI-Powered Command-Line Document Summarizer
 
+A Python-based CLI application that extracts and summarizes TXT and PDF documents using the Gemini API.
+
+### Features
+- Command-line arguments using argparse
+- TXT and PDF text extraction
+- Word and token counting
+- Document chunking for larger inputs
+- AI-powered summarization
+- Automatic summary file generation
+- API timeout and exception handling
+
+### Technologies
+Python, Gemini API, PyPDF, argparse, pathlib, python-dotenv.
+
+### Usage
+
+`python day8.py notes.txt`
+
+`python day8.py sample.pdf`
+
+### Testing Status
+Document extraction, token counting, chunking, file saving and API error handling have been tested. Live summary generation is pending due to Gemini API availability errors.
 ## Author
 
 Kavya
