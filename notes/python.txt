@@ -1,0 +1,7 @@
+Python is a high-level programming language.
+Python supports object-oriented programming.
+Lists are mutable collections of elements.
+Tuples are immutable collections.
+Dictionaries store information as key-value pairs.
+Exception handling prevents unexpected program termination.
+Functions improve code reusability.

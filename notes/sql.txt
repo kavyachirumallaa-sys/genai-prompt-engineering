@@ -1,0 +1,8 @@
+SQL stands for Structured Query Language.
+SELECT retrieves records from a database.
+WHERE filters records based on conditions.
+GROUP BY groups records with common values.
+HAVING filters grouped results.
+JOIN combines records from multiple tables.
+A primary key uniquely identifies a record.
+A foreign key establishes relationships between tables.
